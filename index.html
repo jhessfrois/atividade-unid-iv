@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Sua Loja de Eletrônicos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-content">
+        <h1>TechStore</h1>
+        <div class="header-actions">
+          <button id="btn-tema">🌙</button>
+
+          <button id="btn-carrinho">
+            🛒<span id="contador-carrinho">0</span>
+          </button>
+        </div>
+
+        <nav>
+          <ul class="menu">
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Produtos</a></li>
+            <li><a href="#">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="container produtos">
+        <h2>Nossas Ofertas</h2>
+
+        <div class="grid-produtos" id="lista-produtos">
+        </div>
+      </section>
+    </main>
+
+    <div id="modal-carrinho" class="modal-container hidden">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Seu Carrinho</h2>
+          <button id="fechar-carrinho">X</button>
+        </div>
+        <div id="itens-carrinho">
+          <p>Seu carrinho está vazio.</p>
+        </div>
+        <div class="modal-footer">
+          <h3>Total: <span id="total-carrinho">R$ 0,00</span></h3>
+          <button id="finalizar-compra">Finalizar Compra</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">
+        <p>
+          &copy; <span id="data-atual"></span> TechStore. Todos os direitos
+          reservados.
+        </p>
+        <p>Rua Exemplo, 123 - Cidade Tech/SP</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
